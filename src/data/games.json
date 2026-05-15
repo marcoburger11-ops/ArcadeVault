@@ -1,0 +1,42 @@
+[
+  {
+    "id": "2048",
+    "title": "2048",
+    "description": "Join the numbers and get to the 2048 tile!",
+    "thumbnail": "https://images.unsplash.com/photo-1614332287897-cdc485fa562d?q=80&w=200&h=200&auto=format&fit=crop",
+    "iframeUrl": "https://api.free-games.io/2048",
+    "category": "Puzzle"
+  },
+  {
+    "id": "snake",
+    "title": "Classic Snake",
+    "description": "The timeless arcade classic. Eat apples and grow longer.",
+    "thumbnail": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=200&h=200&auto=format&fit=crop",
+    "iframeUrl": "https://api.free-games.io/snake",
+    "category": "Arcade"
+  },
+  {
+    "id": "tetris",
+    "title": "Block Puzzle",
+    "description": "Stack blocks and clear lines in this addictive puzzle game.",
+    "thumbnail": "https://images.unsplash.com/photo-1605398402397-bc187121287c?q=80&w=200&h=200&auto=format&fit=crop",
+    "iframeUrl": "https://api.free-games.io/tetris",
+    "category": "Puzzle"
+  },
+  {
+    "id": "minesweeper",
+    "title": "Minesweeper",
+    "description": "Flag the mines and clear the grid without blowing up.",
+    "thumbnail": "https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&w=200&h=200&auto=format&fit=crop",
+    "iframeUrl": "https://api.free-games.io/minesweeper",
+    "category": "Strategy"
+  },
+  {
+    "id": "sudoku",
+    "title": "Daily Sudoku",
+    "description": "Challenge your brain with classic number placement puzzles.",
+    "thumbnail": "https://images.unsplash.com/photo-1551103756-84ed890b0b74?q=80&w=200&h=200&auto=format&fit=crop",
+    "iframeUrl": "https://api.free-games.io/sudoku",
+    "category": "Puzzle"
+  }
+]
